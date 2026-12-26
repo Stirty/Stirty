@@ -2,9 +2,9 @@
 
 Media design student in Cologne, Germany. I work on responsive websites, frontend QA, and short-form editing.
 
-### AI-assisted builds
+### How I work
 
-Have a clear idea and know who it is for? I use AI to turn a brief into a working website, prototype, or small tool. I refine the design and test the core flow. If it is meant for a live product, we agree on the requirements and what needs to be checked before launch.
+I work independently with HTML, CSS, JavaScript, and design and editing tools. I also have experience using AI tools where they make sense, but I can work without them. I refine the design, test the core flow, and check that the result meets the brief before delivery.
 
 ### Selected work
 
